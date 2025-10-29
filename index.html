@@ -1,30 +1,40 @@
-index.html
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Karina Valeska González — Abogada & Full-Stack Trainee</title>
-  <meta name="description" content="Portafolio inicial de Karina Valeska González: derecho + desarrollo full-stack (Python/JS) y proyectos legal-tech." />
-  <meta property="og:title" content="Karina Valeska González — Abogada & Full-Stack Trainee" />
-  <meta property="og:description" content="Legal-tech | GitHub Pages | Portafolio" />
+  <title>Karina V. González — Abogada & Full-Stack Trainee</title>
+  <meta name="description" content="Portafolio de Karina Valeska González: derecho + desarrollo full-stack y proyectos legal-tech." />
   <style>
-    :root { --bg:#0b0c10; --panel:#111319; --text:#e5e7eb; --muted:#9ca3af; --ac:#7c3aed; }
-    *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Helvetica,Arial,sans-serif;background:linear-gradient(180deg,#0b0c10,#0e1117);color:var(--text);}
-    .wrap{max-width:880px;margin:auto;padding:48px 20px}
+    :root { --bg:#0b0c10; --panel:#111319; --text:#e5e7eb; --muted:#9ca3af; --ac:#7c3aed; --line:#1f2430; }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Helvetica,Arial,sans-serif;background:linear-gradient(180deg,#0b0c10,#0e1117);color:var(--text);}
+    .wrap{max-width:1000px;margin:auto;padding:48px 20px}
     header{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px}
     .brand{font-weight:700;letter-spacing:.3px}
-    .chip{border:1px solid #2a2f3a;padding:4px 10px;border-radius:999px;font-size:12px;color:var(--muted)}
-    .card{background:var(--panel);border:1px solid #1f2430;border-radius:18px;padding:28px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-    h1{font-size:32px;margin:0 0 10px} p{margin:0 0 12px;color:var(--muted);line-height:1.6}
+    .chip{border:1px solid var(--line);padding:4px 10px;border-radius:999px;font-size:12px;color:var(--muted)}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 10px 30px rgba(0,0,0,.25);margin-bottom:24px}
+    h1{font-size:32px;margin:0 0 10px}
+    h2{font-size:22px;margin:0 0 14px}
+    p{margin:0 0 12px;color:var(--muted);line-height:1.6}
     .kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}
-    .kpi div{background:#0f121b;border:1px solid #1f2430;border-radius:12px;padding:12px;text-align:center}
-    .kpi b{display:block;font-size:18px;color:var(--text)}
+    .kpi div{background:#0f121b;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
     .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-    .btn{padding:10px 14px;border-radius:10px;text-decoration:none;border:1px solid #2a2f3a;color:var(--text)}
+    .btn{padding:10px 14px;border-radius:10px;text-decoration:none;border:1px solid var(--line);color:var(--text)}
     .btn.primary{background:var(--ac);border-color:transparent}
+    /* PROYECTOS */
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .project{background:#0f121b;border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px}
+    .project h3{margin:0;font-size:18px}
+    .tag{display:inline-block;font-size:12px;color:var(--muted);border:1px solid var(--line);padding:2px 8px;border-radius:999px;margin-right:6px}
+    .project .actions{margin-top:auto;display:flex;gap:8px}
+    .muted{color:var(--muted)}
+    /* EXPERIENCIA */
+    .timeline{display:grid;gap:10px}
+    .item{border-left:3px solid var(--ac);padding-left:12px}
     footer{margin-top:28px;text-align:center;color:var(--muted);font-size:13px}
-    @media (max-width:640px){ .kpi{grid-template-columns:1fr 1fr} }
+    @media (max-width:900px){ .grid{grid-template-columns:1fr 1fr} }
+    @media (max-width:640px){ .kpi{grid-template-columns:1fr 1fr} .grid{grid-template-columns:1fr} }
   </style>
 </head>
 <body>
@@ -34,6 +44,7 @@ index.html
       <span class="chip">Legal-Tech · Git & Pages</span>
     </header>
 
+    <!-- HERO -->
     <section class="card">
       <h1>Abogada & Full-Stack Trainee</h1>
       <p>Integro derecho con tecnología para crear soluciones <b>legal-tech</b>: gestor de casos, cobranza inteligente y automatización documental.</p>
@@ -45,7 +56,70 @@ index.html
       <div class="btns">
         <a class="btn primary" href="https://github.com/karinavaleskagonzalez-stack/mi-primer-repo" target="_blank" rel="noopener">Ver código en GitHub</a>
         <a class="btn" href="mailto:tu_correo@ejemplo.com">Contacto</a>
-        <a class="btn" href="#" onclick="alert('Pronto: proyectos y cv 👀')">Próximamente</a>
+        <a class="btn" href="#proyectos">Proyectos</a>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="card">
+      <h2>Proyectos</h2>
+      <div class="grid">
+        <article class="project">
+          <h3>Gestor de Casos Jurídicos</h3>
+          <span>
+            <span class="tag">Python</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">PostgreSQL</span>
+          </span>
+          <p class="muted">Módulo base para expedientes, alertas de plazos e integración con firma electrónica simple.</p>
+          <div class="actions">
+            <a class="btn" href="#" onclick="alert('Repo privado/pendiente');return false;">Ver repo</a>
+            <a class="btn" href="#" onclick="alert('Demo pronto');return false;">Demo</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <h3>CRM + Cobranza Inteligente</h3>
+          <span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Express</span>
+            <span class="tag">Automation</span>
+          </span>
+          <p class="muted">Recordatorios automáticos, estados de deuda y tablero de seguimiento para estudios jurídicos.</p>
+          <div class="actions">
+            <a class="btn" href="#" onclick="alert('Repo pronto');return false;">Ver repo</a>
+            <a class="btn" href="#" onclick="alert('Demo pronto');return false;">Demo</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <h3>Marketplace de Servicios Profesionales</h3>
+          <span>
+            <span class="tag">React</span>
+            <span class="tag">API REST</span>
+            <span class="tag">Escrow</span>
+          </span>
+          <p class="muted">Perfiles verificados, agenda online y pagos con liberación por entrega efectivamente recibida.</p>
+          <div class="actions">
+            <a class="btn" href="#" onclick="alert('Repo pronto');return false;">Ver repo</a>
+            <a class="btn" href="#" onclick="alert('Demo pronto');return false;">Demo</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCIA -->
+    <section class="card">
+      <h2>Experiencia relevante</h2>
+      <div class="timeline">
+        <div class="item">
+          <b>MYG Asociados y Abogados Ltda.</b> — Abogada
+          <div class="muted">Litigación laboral, civil y familia · Automatización de documentos · Gestión de cartera</div>
+        </div>
+        <div class="item">
+          <b>Proyectos Legal-Tech</b> — Product Owner / Dev Trainee
+          <div class="muted">Diseño de flujos, definición de modelos de datos y MVPs con Python/JS.</div>
+        </div>
       </div>
     </section>
 
