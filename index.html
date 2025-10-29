@@ -3,12 +3,53 @@ index.html
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portafolio de Karina Valeska González</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Karina Valeska González — Abogada & Full-Stack Trainee</title>
+  <meta name="description" content="Portafolio inicial de Karina Valeska González: derecho + desarrollo full-stack (Python/JS) y proyectos legal-tech." />
+  <meta property="og:title" content="Karina Valeska González — Abogada & Full-Stack Trainee" />
+  <meta property="og:description" content="Legal-tech | GitHub Pages | Portafolio" />
+  <style>
+    :root { --bg:#0b0c10; --panel:#111319; --text:#e5e7eb; --muted:#9ca3af; --ac:#7c3aed; }
+    *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Helvetica,Arial,sans-serif;background:linear-gradient(180deg,#0b0c10,#0e1117);color:var(--text);}
+    .wrap{max-width:880px;margin:auto;padding:48px 20px}
+    header{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px}
+    .brand{font-weight:700;letter-spacing:.3px}
+    .chip{border:1px solid #2a2f3a;padding:4px 10px;border-radius:999px;font-size:12px;color:var(--muted)}
+    .card{background:var(--panel);border:1px solid #1f2430;border-radius:18px;padding:28px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+    h1{font-size:32px;margin:0 0 10px} p{margin:0 0 12px;color:var(--muted);line-height:1.6}
+    .kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}
+    .kpi div{background:#0f121b;border:1px solid #1f2430;border-radius:12px;padding:12px;text-align:center}
+    .kpi b{display:block;font-size:18px;color:var(--text)}
+    .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+    .btn{padding:10px 14px;border-radius:10px;text-decoration:none;border:1px solid #2a2f3a;color:var(--text)}
+    .btn.primary{background:var(--ac);border-color:transparent}
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:13px}
+    @media (max-width:640px){ .kpi{grid-template-columns:1fr 1fr} }
+  </style>
 </head>
 <body>
-  <h1>Bienvenida a mi primer sitio web</h1>
-  <p>Este sitio fue creado y publicado desde GitHub Pages.</p>
-  <p>Abogada y desarrolladora full stack trainee 🚀</p>
+  <div class="wrap">
+    <header>
+      <div class="brand">Karina V. González</div>
+      <span class="chip">Legal-Tech · Git & Pages</span>
+    </header>
+
+    <section class="card">
+      <h1>Abogada & Full-Stack Trainee</h1>
+      <p>Integro derecho con tecnología para crear soluciones <b>legal-tech</b>: gestor de casos, cobranza inteligente y automatización documental.</p>
+      <div class="kpi">
+        <div><b>Python / JS</b><span class="muted">Stack inicial</span></div>
+        <div><b>Git + GitHub</b><span class="muted">Flujo ramas/PR</span></div>
+        <div><b>Pages</b><span class="muted">Sitio publicado</span></div>
+      </div>
+      <div class="btns">
+        <a class="btn primary" href="https://github.com/karinavaleskagonzalez-stack/mi-primer-repo" target="_blank" rel="noopener">Ver código en GitHub</a>
+        <a class="btn" href="mailto:tu_correo@ejemplo.com">Contacto</a>
+        <a class="btn" href="#" onclick="alert('Pronto: proyectos y cv 👀')">Próximamente</a>
+      </div>
+    </section>
+
+    <footer>© 2025 · Karina Valeska González · Derecho + Desarrollo</footer>
+  </div>
 </body>
 </html>
